@@ -1,0 +1,27 @@
+# Dependensi Terverifikasi Proyek TAS DropoutML (Python 3.12.10)
+# Universitas Kristen Satya Wacana — Magister Sains Data (BD003 / RPS MR-446)
+
+# Komputasi Numerik & Manipulasi Data
+numpy==2.5.2
+pandas==3.0.5
+scipy==1.18.1
+
+# Pembelajaran Mesin, Serialisasi Model & Explainable AI
+scikit-learn==1.9.1
+xgboost==3.4.1
+shap==0.54.1
+joblib==1.6.0
+
+# Visualisasi Ilmiah & Aplikasi Web Dashboard
+matplotlib==3.11.1
+seaborn==0.13.2
+altair==6.3.0
+pillow==12.3.0
+streamlit==1.65.0
+
+# Lingkungan Notebook & Reproduksibilitas
+ipykernel==7.3.0
+nbformat==5.11.1
+nbconvert==7.17.1
+nbclient==0.11.0
+jupyterlab==4.6.3
