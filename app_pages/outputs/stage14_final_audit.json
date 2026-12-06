@@ -1,0 +1,41 @@
+{
+  "deliverables_checked": 9,
+  "missing_or_empty_files": [],
+  "all_9_deliverables_present": true,
+  "consistency_checks": {
+    "n_rows_4424": true,
+    "numpy_val_agreement_100pct": true,
+    "kmeans_k4_sil_03357": true,
+    "test_roc_auc_consistent_meta_s09_s10_s12": true,
+    "test_f1_t050_consistent_s09_s12": true,
+    "test_recall_t024_consistent_s09_s12": true,
+    "test_ece_consistent_s10_s12": true,
+    "raw_csv_sha256_immutable": true
+  },
+  "notebook_audit": {
+    "total_cells": 19,
+    "code_cells": 9,
+    "executed_code_cells": 9,
+    "error_outputs": 0,
+    "passed": true
+  },
+  "article_audit": {
+    "word_count_approx": 5539,
+    "verified_doi_links": 15,
+    "has_abstrak_id": true,
+    "has_abstract_en": true,
+    "has_all_6_sections": true,
+    "passed": true
+  },
+  "artifact_counts": {
+    "figures_png": 26,
+    "tables_csv": 21,
+    "summaries_json": 11,
+    "models_files": 6,
+    "src_py_files": 15,
+    "app_pages_files": 7,
+    "docs_md_files": 17,
+    "docs_pdf_files": 3
+  },
+  "all_audit_passed": true
+}

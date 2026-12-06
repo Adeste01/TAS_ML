@@ -1,0 +1,130 @@
+﻿Fitur_Terproses,Nama_Fitur,Label_ID,Fitur_Rekayasa_Baru,Builtin_Importance,Perm_ROCAUC_Drop_Mean,Perm_ROCAUC_Drop_Std,SHAP_Mean_Abs
+num_skew__failed_units_sem2,failed_units_sem2,MK Gagal Sem. 2 (FE),True,0.32276,0.01722,0.00548,0.61586
+num_reg__pass_rate_sem2,pass_rate_sem2,Rasio Lulus Sem. 2 (FE),True,0.21773,0.01045,0.00448,0.59289
+bin__Tuition fees up to date,Tuition fees up to date,SPP Lancar (0/1),False,0.06639,0.01147,0.0033,0.32162
+num_skew__failed_units_sem1,failed_units_sem1,MK Gagal Sem. 1 (FE),True,0.02519,0.00367,0.00223,0.25312
+num_reg__pass_rate_sem1,pass_rate_sem1,Rasio Lulus Sem. 1 (FE),True,0.03203,0.00399,0.00248,0.24101
+num_reg__financial_risk_score,financial_risk_score,Skor Risiko Finansial (FE),True,0.02934,0.00534,0.00424,0.20735
+num_skew__Age at enrollment,Age at enrollment,Usia saat Masuk,False,0.01902,0.00472,0.00161,0.18108
+num_reg__Unemployment rate,Unemployment rate,Unemployment rate,False,0.00835,0.00214,0.0013,0.14872
+num_reg__Admission grade,Admission grade,Nilai Seleksi Masuk,False,0.01635,1e-05,0.00139,0.13724
+num_reg__Curricular units 2nd sem (approved),Curricular units 2nd sem (approved),MK Lulus Sem. 2,False,0.01518,0.00088,0.00175,0.13161
+num_reg__Curricular units 2nd sem (evaluations),Curricular units 2nd sem (evaluations),Evaluasi Sem. 2,False,0.01523,0.00103,0.00151,0.11919
+num_reg__Curricular units 2nd sem (grade),Curricular units 2nd sem (grade),Nilai Sem. 2,False,0.0178,0.00161,0.00161,0.10934
+bin__Displaced,Displaced,Displaced,False,0.00248,0.00067,0.00142,0.10396
+num_skew__Application order,Application order,Application order,False,0.00316,0.00088,0.00106,0.08762
+num_reg__GDP,GDP,GDP Makroekonomi,False,0.01879,-0.00012,0.00096,0.0813
+nom_ohe__Course_9853,Course_9853,Course_9853,False,0.00936,0.00046,0.00071,0.07381
+num_reg__grade_admission_diff,grade_admission_diff,Selisih Nilai Masuk (FE),True,0.01783,-3e-05,0.00151,0.06975
+num_reg__delta_approved_s2_s1,delta_approved_s2_s1,Tren Lulus S2-S1 (FE),True,0.00511,-0.0,0.00064,0.06156
+num_reg__Curricular units 1st sem (evaluations),Curricular units 1st sem (evaluations),Evaluasi Sem. 1,False,0.00917,-0.00019,0.00064,0.05994
+nom_ohe__Course_9773,Course_9773,Course_9773,False,0.00317,0.00046,0.00116,0.05635
+num_reg__Curricular units 1st sem (grade),Curricular units 1st sem (grade),Nilai Sem. 1,False,0.00887,0.00012,0.00082,0.05501
+bin__Gender,Gender,Gender Laki-laki (0/1),False,0.00219,0.00073,0.00062,0.05468
+num_reg__delta_grade_s2_s1,delta_grade_s2_s1,Tren Nilai S2-S1 (FE),True,0.01172,0.00135,0.00087,0.05355
+nom_ohe__Mother's occupation_infrequent_sklearn,Mother's occupation_infrequent_sklearn,Mother's occupation_infrequent_sklearn,False,0.00456,0.0027,0.00112,0.05287
+nom_ohe__Application mode_1,Application mode_1,Application mode_1,False,0.00298,0.00046,0.00042,0.05017
+nom_ohe__Mother's occupation_0,Mother's occupation_0,Mother's occupation_0,False,0.00539,0.00171,0.00085,0.04982
+nom_ohe__Course_9130,Course_9130,Course_9130,False,0.00523,0.00014,0.00063,0.04699
+num_reg__eval_rate_sem1,eval_rate_sem1,Rasio Evaluasi Sem. 1 (FE),True,0.01043,0.00056,0.00055,0.04597
+num_reg__Previous qualification (grade),Previous qualification (grade),Nilai Kualifikasi Sblm.,False,0.01463,0.00038,0.00099,0.04337
+nom_ohe__Course_9238,Course_9238,Course_9238,False,0.0023,0.00062,0.00052,0.03112
+nom_ohe__Father's occupation_4,Father's occupation_4,Father's occupation_4,False,0.00238,-0.00076,0.00062,0.02961
+nom_ohe__Father's occupation_6,Father's occupation_6,Father's occupation_6,False,0.00086,0.00092,0.00079,0.02571
+num_reg__Inflation rate,Inflation rate,Inflation rate,False,0.00543,0.0007,0.00036,0.02563
+nom_ohe__Course_9991,Course_9991,Course_9991,False,0.00219,0.00108,0.00052,0.02519
+num_skew__Curricular units 1st sem (credited),Curricular units 1st sem (credited),Curricular units 1st sem (credited),False,0.00382,0.00043,0.00033,0.02206
+bin__is_mature_student,is_mature_student,Mahasiswa Dewasa >=23th (FE),True,0.00277,0.00053,0.00021,0.01979
+nom_ohe__Mother's occupation_9,Mother's occupation_9,Mother's occupation_9,False,0.00123,0.00015,0.00025,0.01837
+bin__Scholarship holder,Scholarship holder,Penerima Beasiswa (0/1),False,0.00194,0.00089,0.00035,0.01731
+nom_ohe__Course_9254,Course_9254,Course_9254,False,0.00111,0.00033,0.00026,0.01652
+nom_ohe__Father's qualification_34,Father's qualification_34,Father's qualification_34,False,0.00177,0.00071,0.00045,0.0156
+bin__Debtor,Debtor,Status Penunggak (0/1),False,0.00165,3e-05,0.0005,0.01527
+num_reg__Curricular units 2nd sem (enrolled),Curricular units 2nd sem (enrolled),MK Diambil Sem. 2,False,0.0035,0.00038,0.00048,0.01397
+num_reg__Curricular units 1st sem (approved),Curricular units 1st sem (approved),MK Lulus Sem. 1,False,0.00285,3e-05,0.00018,0.01384
+nom_ohe__Father's occupation_3,Father's occupation_3,Father's occupation_3,False,0.00157,1e-05,0.0002,0.01369
+nom_ohe__Course_9670,Course_9670,Course_9670,False,0.00049,0.00067,0.00021,0.01357
+nom_ohe__Mother's occupation_7,Mother's occupation_7,Mother's occupation_7,False,0.00081,-0.0001,0.00028,0.01222
+nom_ohe__Father's qualification_infrequent_sklearn,Father's qualification_infrequent_sklearn,Father's qualification_infrequent_sklearn,False,0.00166,-9e-05,0.00057,0.01211
+nom_ohe__Course_9147,Course_9147,Course_9147,False,0.00084,0.00027,0.00027,0.01171
+nom_ohe__Father's qualification_38,Father's qualification_38,Father's qualification_38,False,0.00058,0.00011,0.00016,0.01133
+nom_ohe__Course_9085,Course_9085,Course_9085,False,0.00074,3e-05,0.00016,0.01099
+bin__zero_approved_sem2,zero_approved_sem2,zero_approved_sem2,True,0.00161,1e-05,0.00012,0.0106
+num_skew__Curricular units 2nd sem (credited),Curricular units 2nd sem (credited),Curricular units 2nd sem (credited),False,0.00142,0.00011,0.00022,0.01005
+nom_ohe__Mother's occupation_2,Mother's occupation_2,Mother's occupation_2,False,0.00061,-0.00062,0.00043,0.01002
+nom_ohe__Application mode_7,Application mode_7,Application mode_7,False,0.00039,0.0001,0.00043,0.00998
+nom_ohe__Mother's qualification_34,Mother's qualification_34,Mother's qualification_34,False,0.00043,-2e-05,0.00022,0.00949
+nom_ohe__Mother's qualification_19,Mother's qualification_19,Mother's qualification_19,False,0.00108,3e-05,0.00013,0.00947
+nom_ohe__Application mode_44,Application mode_44,Application mode_44,False,0.00103,-0.00016,0.00013,0.00889
+num_reg__Curricular units 1st sem (enrolled),Curricular units 1st sem (enrolled),MK Diambil Sem. 1,False,0.00166,5e-05,0.0002,0.00874
+nom_ohe__Mother's occupation_3,Mother's occupation_3,Mother's occupation_3,False,0.00271,-0.00018,0.00033,0.00865
+nom_ohe__Father's occupation_2,Father's occupation_2,Father's occupation_2,False,0.00054,1e-05,0.00015,0.00813
+nom_ohe__Marital status_4,Marital status_4,Marital status_4,False,0.00045,0.0003,0.00026,0.00809
+num_skew__Curricular units 1st sem (without evaluations),Curricular units 1st sem (without evaluations),Curricular units 1st sem (without evaluations),False,0.00227,0.00016,0.00035,0.00807
+nom_ohe__Father's qualification_1,Father's qualification_1,Father's qualification_1,False,0.00142,1e-05,0.00015,0.00794
+nom_ohe__Application mode_17,Application mode_17,Application mode_17,False,0.00076,8e-05,0.00017,0.00783
+nom_ohe__Mother's occupation_90,Mother's occupation_90,Mother's occupation_90,False,0.00067,9e-05,0.00026,0.00781
+nom_ohe__Application mode_51,Application mode_51,Application mode_51,False,0.00284,0.00029,0.00065,0.0077
+nom_ohe__Father's occupation_10,Father's occupation_10,Father's occupation_10,False,0.00038,0.00027,0.00013,0.00727
+nom_ohe__Father's occupation_5,Father's occupation_5,Father's occupation_5,False,0.00055,0.00016,9e-05,0.00685
+nom_ohe__Mother's qualification_37,Mother's qualification_37,Mother's qualification_37,False,0.00064,-1e-05,0.00017,0.00661
+nom_ohe__Application mode_infrequent_sklearn,Application mode_infrequent_sklearn,Application mode_infrequent_sklearn,False,0.00087,0.00013,0.00028,0.00652
+nom_ohe__Course_9119,Course_9119,Course_9119,False,0.00192,-1e-05,0.0002,0.00652
+nom_ohe__Mother's occupation_6,Mother's occupation_6,Mother's occupation_6,False,0.0003,0.0001,0.00019,0.00631
+nom_ohe__Course_171,Course_171,Course_171,False,0.00062,0.0002,0.00013,0.00501
+nom_ohe__Father's qualification_37,Father's qualification_37,Father's qualification_37,False,0.00036,5e-05,9e-05,0.00488
+nom_ohe__Mother's qualification_1,Mother's qualification_1,Mother's qualification_1,False,0.00113,-0.00024,0.00018,0.00488
+nom_ohe__Mother's qualification_12,Mother's qualification_12,Mother's qualification_12,False,0.00054,0.00094,0.00017,0.00453
+nom_ohe__Mother's qualification_infrequent_sklearn,Mother's qualification_infrequent_sklearn,Mother's qualification_infrequent_sklearn,False,0.00041,-1e-05,0.00022,0.00446
+nom_ohe__Course_9003,Course_9003,Course_9003,False,0.00016,-0.00017,9e-05,0.00438
+nom_ohe__Mother's occupation_5,Mother's occupation_5,Mother's occupation_5,False,0.00109,-9e-05,9e-05,0.00426
+nom_ohe__Mother's occupation_8,Mother's occupation_8,Mother's occupation_8,False,0.00057,0.0,0.00015,0.00414
+nom_ohe__Previous qualification_1,Previous qualification_1,Previous qualification_1,False,0.00047,9e-05,0.00014,0.0039
+nom_ohe__Father's occupation_9,Father's occupation_9,Father's occupation_9,False,0.0012,0.00022,0.00013,0.00381
+num_skew__Curricular units 2nd sem (without evaluations),Curricular units 2nd sem (without evaluations),Curricular units 2nd sem (without evaluations),False,0.00033,0.00013,0.00014,0.0038
+nom_ohe__Previous qualification_19,Previous qualification_19,Previous qualification_19,False,0.00039,-6e-05,0.0003,0.00363
+nom_ohe__Father's qualification_3,Father's qualification_3,Father's qualification_3,False,0.00028,-4e-05,0.00013,0.0035
+nom_ohe__Father's occupation_infrequent_sklearn,Father's occupation_infrequent_sklearn,Father's occupation_infrequent_sklearn,False,0.00059,9e-05,0.00012,0.00342
+nom_ohe__Father's occupation_7,Father's occupation_7,Father's occupation_7,False,4e-05,-3e-05,5e-05,0.00337
+nom_ohe__Mother's qualification_38,Mother's qualification_38,Mother's qualification_38,False,0.00022,6e-05,7e-05,0.00273
+nom_ohe__Course_9070,Course_9070,Course_9070,False,0.00064,5e-05,9e-05,0.00271
+nom_ohe__Mother's qualification_2,Mother's qualification_2,Mother's qualification_2,False,0.00024,-6e-05,0.0001,0.00268
+nom_ohe__Previous qualification_12,Previous qualification_12,Previous qualification_12,False,0.00025,0.00013,0.00021,0.00236
+nom_ohe__Marital status_2,Marital status_2,Marital status_2,False,0.0002,-1e-05,3e-05,0.00222
+nom_ohe__Previous qualification_3,Previous qualification_3,Previous qualification_3,False,0.00018,8e-05,3e-05,0.00216
+nom_ohe__Father's qualification_19,Father's qualification_19,Father's qualification_19,False,0.00024,-2e-05,6e-05,0.00213
+nom_ohe__Father's occupation_1,Father's occupation_1,Father's occupation_1,False,0.00054,-3e-05,4e-05,0.00213
+nom_ohe__Application mode_43,Application mode_43,Application mode_43,False,0.00048,8e-05,5e-05,0.002
+bin__Daytime/evening attendance,Daytime/evening attendance,Daytime/evening attendance,False,0.00062,0.00017,8e-05,0.00186
+nom_ohe__Father's occupation_0,Father's occupation_0,Father's occupation_0,False,0.00026,-1e-05,4e-05,0.00185
+nom_ohe__Course_8014,Course_8014,Course_8014,False,0.00025,-1e-05,4e-05,0.00149
+nom_ohe__Father's qualification_2,Father's qualification_2,Father's qualification_2,False,0.00039,8e-05,6e-05,0.00134
+nom_ohe__Father's occupation_8,Father's occupation_8,Father's occupation_8,False,0.00026,2e-05,3e-05,0.00122
+nom_ohe__Application mode_18,Application mode_18,Application mode_18,False,8e-05,-0.0,5e-05,0.00108
+bin__Educational special needs,Educational special needs,Educational special needs,False,5e-05,2e-05,7e-05,0.00102
+nom_ohe__Father's occupation_90,Father's occupation_90,Father's occupation_90,False,0.00015,1e-05,4e-05,0.00099
+nom_ohe__Mother's qualification_3,Mother's qualification_3,Mother's qualification_3,False,0.00023,5e-05,7e-05,0.00092
+nom_ohe__Application mode_42,Application mode_42,Application mode_42,False,0.00039,-1e-05,2e-05,0.00085
+nom_ohe__Marital status_1,Marital status_1,Marital status_1,False,7e-05,1e-05,2e-05,0.00077
+nom_ohe__Mother's occupation_4,Mother's occupation_4,Mother's occupation_4,False,5e-05,-0.0,1e-05,0.00075
+nom_ohe__Father's qualification_4,Father's qualification_4,Father's qualification_4,False,0.00024,-1e-05,1e-05,0.00064
+nom_ohe__Application mode_39,Application mode_39,Application mode_39,False,8e-05,0.0,2e-05,0.00056
+nom_ohe__Previous qualification_2,Previous qualification_2,Previous qualification_2,False,0.0002,0.0,0.0,0.0005
+nom_ohe__Application mode_53,Application mode_53,Application mode_53,False,6e-05,-4e-05,2e-05,0.00046
+nom_ohe__Previous qualification_39,Previous qualification_39,Previous qualification_39,False,3e-05,-1e-05,3e-05,0.00028
+bin__zero_approved_sem1,zero_approved_sem1,zero_approved_sem1,True,0.0,0.0,0.0,0.0
+bin__International,International,International,False,0.0,0.0,0.0,0.0
+nom_ohe__Application mode_16,Application mode_16,Application mode_16,False,0.0,0.0,0.0,0.0
+nom_ohe__Marital status_infrequent_sklearn,Marital status_infrequent_sklearn,Marital status_infrequent_sklearn,False,0.0,0.0,0.0,0.0
+nom_ohe__Father's qualification_12,Father's qualification_12,Father's qualification_12,False,0.0,0.0,0.0,0.0
+nom_ohe__Mother's qualification_4,Mother's qualification_4,Mother's qualification_4,False,0.0,0.0,0.0,0.0
+nom_ohe__Nacionality_1,Nacionality_1,Nacionality_1,False,0.0,0.0,0.0,0.0
+nom_ohe__Previous qualification_infrequent_sklearn,Previous qualification_infrequent_sklearn,Previous qualification_infrequent_sklearn,False,0.0,0.0,0.0,0.0
+nom_ohe__Course_infrequent_sklearn,Course_infrequent_sklearn,Course_infrequent_sklearn,False,0.0,0.0,0.0,0.0
+nom_ohe__Course_9500,Course_9500,Course_9500,False,0.0,0.0,0.0,0.0
+nom_ohe__Course_9556,Course_9556,Course_9556,False,0.0,0.0,0.0,0.0
+nom_ohe__Nacionality_41,Nacionality_41,Nacionality_41,False,0.0,0.0,0.0,0.0
+nom_ohe__Nacionality_infrequent_sklearn,Nacionality_infrequent_sklearn,Nacionality_infrequent_sklearn,False,0.0,0.0,0.0,0.0
+nom_ohe__Previous qualification_40,Previous qualification_40,Previous qualification_40,False,0.0,0.0,0.0,0.0
+nom_ohe__Previous qualification_42,Previous qualification_42,Previous qualification_42,False,0.0,0.0,0.0,0.0
+nom_ohe__Mother's occupation_1,Mother's occupation_1,Mother's occupation_1,False,0.0,0.0,0.0,0.0
