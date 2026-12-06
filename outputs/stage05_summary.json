@@ -1,0 +1,307 @@
+{
+  "split_balance": {
+    "Train (70%)": {
+      "n": 3096,
+      "dropout_pct": 32.11,
+      "graduate_pct": 49.94,
+      "enrolled_pct": 17.96
+    },
+    "Validation (15%)": {
+      "n": 664,
+      "dropout_pct": 32.08,
+      "graduate_pct": 50.0,
+      "enrolled_pct": 17.92
+    },
+    "Test (15%)": {
+      "n": 664,
+      "dropout_pct": 32.23,
+      "graduate_pct": 49.85,
+      "enrolled_pct": 17.92
+    }
+  },
+  "dimensions": {
+    "raw_features": 36,
+    "engineered_added": 12,
+    "after_ohe_without_min_frequency": 245,
+    "after_ohe_with_min_frequency_20": 129,
+    "l1_selected_features": 41,
+    "top_mi_selected_features": 35
+  },
+  "leakage_audit": {
+    "train_val_test_disjoint": true,
+    "test_set_locked_untouched_for_selection": true,
+    "train_scaled_max_abs_mean": 1e-15,
+    "val_scaled_max_abs_mean": 0.06849,
+    "test_scaled_max_abs_mean": 0.08603,
+    "any_nan_after_pipeline": false
+  },
+  "preprocessing_impact_validation": [
+    {
+      "Skenario_Perlakuan": "A. 36 Fitur Mentah (Tanpa OHE Nominal, Hanya Scaling)",
+      "Jumlah_Fitur": 36,
+      "Accuracy": 0.8404,
+      "Precision": 0.8057,
+      "Recall": 0.662,
+      "F1_Score": 0.7268,
+      "ROC_AUC": 0.8857,
+      "PR_AUC": 0.8265
+    },
+    {
+      "Skenario_Perlakuan": "B. 36 Fitur + OHE Nominal (min_freq=20) + log1p + Scaling",
+      "Jumlah_Fitur": 117,
+      "Accuracy": 0.8494,
+      "Precision": 0.8192,
+      "Recall": 0.6808,
+      "F1_Score": 0.7436,
+      "ROC_AUC": 0.8955,
+      "PR_AUC": 0.8483
+    },
+    {
+      "Skenario_Perlakuan": "C. Skenario B + 12 Fitur Rekayasa Domain (Pipeline Penuh)",
+      "Jumlah_Fitur": 129,
+      "Accuracy": 0.8479,
+      "Precision": 0.8077,
+      "Recall": 0.6901,
+      "F1_Score": 0.7443,
+      "ROC_AUC": 0.8947,
+      "PR_AUC": 0.8517
+    },
+    {
+      "Skenario_Perlakuan": "D1. Pipeline Penuh + Seleksi Fitur L1 (Embedded, Train Only)",
+      "Jumlah_Fitur": 41,
+      "Accuracy": 0.8554,
+      "Precision": 0.8197,
+      "Recall": 0.7042,
+      "F1_Score": 0.7576,
+      "ROC_AUC": 0.8931,
+      "PR_AUC": 0.8443
+    },
+    {
+      "Skenario_Perlakuan": "D2. Pipeline Penuh + Seleksi Top-35 Mutual Information (Train Only)",
+      "Jumlah_Fitur": 35,
+      "Accuracy": 0.8464,
+      "Precision": 0.8136,
+      "Recall": 0.6761,
+      "F1_Score": 0.7385,
+      "ROC_AUC": 0.8805,
+      "PR_AUC": 0.8157
+    }
+  ],
+  "top_10_features_by_mi": [
+    {
+      "Fitur_Terproses": "num_reg__pass_rate_sem2",
+      "Nama_Ringkas": "pass_rate_sem2",
+      "Fitur_Rekayasa_Baru": true,
+      "Mutual_Info_Train": 0.23494,
+      "ANOVA_F_Train": 2424.435,
+      "ANOVA_p": 0.0,
+      "L1_Abs_Coef_Train": 0.40439,
+      "Terpilih_L1": true
+    },
+    {
+      "Fitur_Terproses": "num_skew__failed_units_sem2",
+      "Nama_Ringkas": "failed_units_sem2",
+      "Fitur_Rekayasa_Baru": true,
+      "Mutual_Info_Train": 0.22696,
+      "ANOVA_F_Train": 2006.145,
+      "ANOVA_p": 0.0,
+      "L1_Abs_Coef_Train": 0.78998,
+      "Terpilih_L1": true
+    },
+    {
+      "Fitur_Terproses": "num_reg__Curricular units 2nd sem (approved)",
+      "Nama_Ringkas": "Curricular units 2nd sem (approved)",
+      "Fitur_Rekayasa_Baru": false,
+      "Mutual_Info_Train": 0.21979,
+      "ANOVA_F_Train": 1475.402,
+      "ANOVA_p": 2.7186969836323635e-264,
+      "L1_Abs_Coef_Train": 0.30361,
+      "Terpilih_L1": true
+    },
+    {
+      "Fitur_Terproses": "num_reg__pass_rate_sem1",
+      "Nama_Ringkas": "pass_rate_sem1",
+      "Fitur_Rekayasa_Baru": true,
+      "Mutual_Info_Train": 0.19787,
+      "ANOVA_F_Train": 1655.458,
+      "ANOVA_p": 2.8300388333966936e-290,
+      "L1_Abs_Coef_Train": 0.0,
+      "Terpilih_L1": false
+    },
+    {
+      "Fitur_Terproses": "num_skew__failed_units_sem1",
+      "Nama_Ringkas": "failed_units_sem1",
+      "Fitur_Rekayasa_Baru": true,
+      "Mutual_Info_Train": 0.19631,
+      "ANOVA_F_Train": 1512.696,
+      "ANOVA_p": 9.320103322802502e-270,
+      "L1_Abs_Coef_Train": 0.41363,
+      "Terpilih_L1": true
+    },
+    {
+      "Fitur_Terproses": "num_reg__Curricular units 2nd sem (grade)",
+      "Nama_Ringkas": "Curricular units 2nd sem (grade)",
+      "Fitur_Rekayasa_Baru": false,
+      "Mutual_Info_Train": 0.18801,
+      "ANOVA_F_Train": 1537.341,
+      "ANOVA_p": 2.4117153352366944e-273,
+      "L1_Abs_Coef_Train": 0.25699,
+      "Terpilih_L1": true
+    },
+    {
+      "Fitur_Terproses": "num_reg__eval_rate_sem1",
+      "Nama_Ringkas": "eval_rate_sem1",
+      "Fitur_Rekayasa_Baru": true,
+      "Mutual_Info_Train": 0.17145,
+      "ANOVA_F_Train": 1372.938,
+      "ANOVA_p": 4.809229900989386e-249,
+      "L1_Abs_Coef_Train": 0.0,
+      "Terpilih_L1": false
+    },
+    {
+      "Fitur_Terproses": "num_reg__Curricular units 1st sem (approved)",
+      "Nama_Ringkas": "Curricular units 1st sem (approved)",
+      "Fitur_Rekayasa_Baru": false,
+      "Mutual_Info_Train": 0.17018,
+      "ANOVA_F_Train": 890.137,
+      "ANOVA_p": 3.97632666710325e-172,
+      "L1_Abs_Coef_Train": 0.0,
+      "Terpilih_L1": false
+    },
+    {
+      "Fitur_Terproses": "num_reg__Curricular units 1st sem (grade)",
+      "Nama_Ringkas": "Curricular units 1st sem (grade)",
+      "Fitur_Rekayasa_Baru": false,
+      "Mutual_Info_Train": 0.15526,
+      "ANOVA_F_Train": 945.945,
+      "ANOVA_p": 1.7519315145061401e-181,
+      "L1_Abs_Coef_Train": 0.0,
+      "Terpilih_L1": false
+    },
+    {
+      "Fitur_Terproses": "bin__zero_approved_sem2",
+      "Nama_Ringkas": "zero_approved_sem2",
+      "Fitur_Rekayasa_Baru": true,
+      "Mutual_Info_Train": 0.14294,
+      "ANOVA_F_Train": 1362.924,
+      "ANOVA_p": 1.5525439722537254e-247,
+      "L1_Abs_Coef_Train": 0.0,
+      "Terpilih_L1": false
+    }
+  ],
+  "top_10_features_by_l1": [
+    {
+      "Fitur_Terproses": "bin__Tuition fees up to date",
+      "Nama_Ringkas": "Tuition fees up to date",
+      "Fitur_Rekayasa_Baru": false,
+      "Mutual_Info_Train": 0.08656,
+      "ANOVA_F_Train": 711.667,
+      "ANOVA_p": 2.6829378965100326e-141,
+      "L1_Abs_Coef_Train": 1.57689,
+      "Terpilih_L1": true
+    },
+    {
+      "Fitur_Terproses": "nom_ohe__Mother's occupation_infrequent_sklearn",
+      "Nama_Ringkas": "Mother's occupation_infrequent_sklearn",
+      "Fitur_Rekayasa_Baru": false,
+      "Mutual_Info_Train": 0.00284,
+      "ANOVA_F_Train": 7.364,
+      "ANOVA_p": 0.006691721238756742,
+      "L1_Abs_Coef_Train": 0.95049,
+      "Terpilih_L1": true
+    },
+    {
+      "Fitur_Terproses": "nom_ohe__Course_9853",
+      "Nama_Ringkas": "Course_9853",
+      "Fitur_Rekayasa_Baru": false,
+      "Mutual_Info_Train": 0.0,
+      "ANOVA_F_Train": 9.139,
+      "ANOVA_p": 0.002523269337259384,
+      "L1_Abs_Coef_Train": 0.88427,
+      "Terpilih_L1": true
+    },
+    {
+      "Fitur_Terproses": "num_skew__failed_units_sem2",
+      "Nama_Ringkas": "failed_units_sem2",
+      "Fitur_Rekayasa_Baru": true,
+      "Mutual_Info_Train": 0.22696,
+      "ANOVA_F_Train": 2006.145,
+      "ANOVA_p": 0.0,
+      "L1_Abs_Coef_Train": 0.78998,
+      "Terpilih_L1": true
+    },
+    {
+      "Fitur_Terproses": "nom_ohe__Mother's occupation_0",
+      "Nama_Ringkas": "Mother's occupation_0",
+      "Fitur_Rekayasa_Baru": false,
+      "Mutual_Info_Train": 0.02241,
+      "ANOVA_F_Train": 69.56,
+      "ANOVA_p": 1.101699190210058e-16,
+      "L1_Abs_Coef_Train": 0.74527,
+      "Terpilih_L1": true
+    },
+    {
+      "Fitur_Terproses": "nom_ohe__Course_9130",
+      "Nama_Ringkas": "Course_9130",
+      "Fitur_Rekayasa_Baru": false,
+      "Mutual_Info_Train": 0.01064,
+      "ANOVA_F_Train": 27.287,
+      "ANOVA_p": 1.870124225433968e-07,
+      "L1_Abs_Coef_Train": 0.67029,
+      "Terpilih_L1": true
+    },
+    {
+      "Fitur_Terproses": "bin__is_mature_student",
+      "Nama_Ringkas": "is_mature_student",
+      "Fitur_Rekayasa_Baru": true,
+      "Mutual_Info_Train": 0.0592,
+      "ANOVA_F_Train": 322.802,
+      "ANOVA_p": 9.831927620500274e-69,
+      "L1_Abs_Coef_Train": 0.43529,
+      "Terpilih_L1": true
+    },
+    {
+      "Fitur_Terproses": "nom_ohe__Course_9991",
+      "Nama_Ringkas": "Course_9991",
+      "Fitur_Rekayasa_Baru": false,
+      "Mutual_Info_Train": 0.0,
+      "ANOVA_F_Train": 47.275,
+      "ANOVA_p": 7.434502119618204e-12,
+      "L1_Abs_Coef_Train": 0.41969,
+      "Terpilih_L1": true
+    },
+    {
+      "Fitur_Terproses": "num_skew__failed_units_sem1",
+      "Nama_Ringkas": "failed_units_sem1",
+      "Fitur_Rekayasa_Baru": true,
+      "Mutual_Info_Train": 0.19631,
+      "ANOVA_F_Train": 1512.696,
+      "ANOVA_p": 9.320103322802502e-270,
+      "L1_Abs_Coef_Train": 0.41363,
+      "Terpilih_L1": true
+    },
+    {
+      "Fitur_Terproses": "num_reg__pass_rate_sem2",
+      "Nama_Ringkas": "pass_rate_sem2",
+      "Fitur_Rekayasa_Baru": true,
+      "Mutual_Info_Train": 0.23494,
+      "ANOVA_F_Train": 2424.435,
+      "ANOVA_p": 0.0,
+      "L1_Abs_Coef_Train": 0.40439,
+      "Terpilih_L1": true
+    }
+  ],
+  "artifacts": {
+    "split_indices": "D:\\S2\\Machine Learning\\TAS_Sem1_2627\\Proyek_TAS_DropoutML\\data\\processed\\split_indices.json",
+    "preprocessor_joblib": "D:\\S2\\Machine Learning\\TAS_Sem1_2627\\Proyek_TAS_DropoutML\\models\\preprocessor_stage05.joblib",
+    "train_processed": "D:\\S2\\Machine Learning\\TAS_Sem1_2627\\Proyek_TAS_DropoutML\\data\\processed\\train_processed.csv",
+    "val_processed": "D:\\S2\\Machine Learning\\TAS_Sem1_2627\\Proyek_TAS_DropoutML\\data\\processed\\val_processed.csv",
+    "test_processed": "D:\\S2\\Machine Learning\\TAS_Sem1_2627\\Proyek_TAS_DropoutML\\data\\processed\\test_processed.csv",
+    "feature_selection_csv": "D:\\S2\\Machine Learning\\TAS_Sem1_2627\\Proyek_TAS_DropoutML\\outputs\\stage05_feature_selection.csv",
+    "impact_csv": "D:\\S2\\Machine Learning\\TAS_Sem1_2627\\Proyek_TAS_DropoutML\\outputs\\stage05_preprocessing_impact.csv",
+    "figures": [
+      "D:\\S2\\Machine Learning\\TAS_Sem1_2627\\Proyek_TAS_DropoutML\\outputs\\figures\\fig05_1_feature_engineering_dan_seleksi.png",
+      "D:\\S2\\Machine Learning\\TAS_Sem1_2627\\Proyek_TAS_DropoutML\\outputs\\figures\\fig05_2_dampak_preprocessing_dan_split.png"
+    ]
+  }
+}

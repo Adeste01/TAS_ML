@@ -1,0 +1,568 @@
+{
+  "profile_features_used_for_clustering": [
+    "Age at enrollment",
+    "Admission grade",
+    "Tuition fees up to date",
+    "Debtor",
+    "Scholarship holder",
+    "Gender",
+    "financial_risk_score",
+    "Curricular units 1st sem (enrolled)",
+    "Curricular units 1st sem (approved)",
+    "Curricular units 1st sem (grade)",
+    "pass_rate_sem1",
+    "failed_units_sem1",
+    "Curricular units 2nd sem (enrolled)",
+    "Curricular units 2nd sem (approved)",
+    "Curricular units 2nd sem (grade)",
+    "pass_rate_sem2",
+    "failed_units_sem2",
+    "delta_approved_s2_s1",
+    "delta_grade_s2_s1"
+  ],
+  "kmeans_k2_to_k10": [
+    {
+      "K": 2,
+      "WCSS_Inertia": 41027.43,
+      "Silhouette_Score": 0.3825,
+      "Davies_Bouldin": 1.349,
+      "Calinski_Harabasz": 1342.09
+    },
+    {
+      "K": 3,
+      "WCSS_Inertia": 36923.22,
+      "Silhouette_Score": 0.3454,
+      "Davies_Bouldin": 1.3258,
+      "Calinski_Harabasz": 917.3
+    },
+    {
+      "K": 4,
+      "WCSS_Inertia": 33209.06,
+      "Silhouette_Score": 0.3357,
+      "Davies_Bouldin": 1.6316,
+      "Calinski_Harabasz": 794.98
+    },
+    {
+      "K": 5,
+      "WCSS_Inertia": 29816.81,
+      "Silhouette_Score": 0.22,
+      "Davies_Bouldin": 1.6002,
+      "Calinski_Harabasz": 751.77
+    },
+    {
+      "K": 6,
+      "WCSS_Inertia": 26796.98,
+      "Silhouette_Score": 0.2386,
+      "Davies_Bouldin": 1.3471,
+      "Calinski_Harabasz": 738.62
+    },
+    {
+      "K": 7,
+      "WCSS_Inertia": 24219.7,
+      "Silhouette_Score": 0.2578,
+      "Davies_Bouldin": 1.3479,
+      "Calinski_Harabasz": 735.58
+    },
+    {
+      "K": 8,
+      "WCSS_Inertia": 22632.43,
+      "Silhouette_Score": 0.2503,
+      "Davies_Bouldin": 1.431,
+      "Calinski_Harabasz": 705.43
+    },
+    {
+      "K": 9,
+      "WCSS_Inertia": 21322.68,
+      "Silhouette_Score": 0.254,
+      "Davies_Bouldin": 1.416,
+      "Calinski_Harabasz": 678.66
+    },
+    {
+      "K": 10,
+      "WCSS_Inertia": 20332.3,
+      "Silhouette_Score": 0.2474,
+      "Davies_Bouldin": 1.4114,
+      "Calinski_Harabasz": 649.14
+    }
+  ],
+  "k_highest_silhouette": 2,
+  "k_selected_for_personas": 4,
+  "kmeans_k4_silhouette": 0.3357,
+  "ward_k4_silhouette": 0.182,
+  "ward_k4_davies_bouldin": 1.4603,
+  "ari_kmeans_vs_ward_k4": 0.4117,
+  "kmeans_personas": [
+    {
+      "Klaster": "C1",
+      "Jumlah_n": 408,
+      "Proporsi_Pct": 13.18,
+      "Dropout_Rate_Pct": 80.15,
+      "Graduate_Pct": 1.47,
+      "Enrolled_Pct": 18.38,
+      "Mean_Age": 25.58,
+      "Pct_SPP_Lancar": 57.6,
+      "Pct_Debtor": 34.8,
+      "Pct_Beasiswa": 7.6,
+      "Mean_PassRate_S1": 0.553,
+      "Mean_PassRate_S2": 0.281,
+      "Mean_Grade_S1": 12.02,
+      "Mean_Grade_S2": 7.7,
+      "Mean_Failed_S2": 4.3,
+      "Mean_Silhouette_Klaster": 0.034
+    },
+    {
+      "Klaster": "C2",
+      "Jumlah_n": 518,
+      "Proporsi_Pct": 16.73,
+      "Dropout_Rate_Pct": 79.34,
+      "Graduate_Pct": 11.58,
+      "Enrolled_Pct": 9.07,
+      "Mean_Age": 25.7,
+      "Pct_SPP_Lancar": 72.0,
+      "Pct_Debtor": 18.3,
+      "Pct_Beasiswa": 10.4,
+      "Mean_PassRate_S1": 0.003,
+      "Mean_PassRate_S2": 0.022,
+      "Mean_Grade_S1": 0.14,
+      "Mean_Grade_S2": 0.77,
+      "Mean_Failed_S2": 4.03,
+      "Mean_Silhouette_Klaster": 0.2534
+    },
+    {
+      "Klaster": "C3",
+      "Jumlah_n": 163,
+      "Proporsi_Pct": 5.26,
+      "Dropout_Rate_Pct": 21.47,
+      "Graduate_Pct": 66.87,
+      "Enrolled_Pct": 11.66,
+      "Mean_Age": 28.72,
+      "Pct_SPP_Lancar": 92.0,
+      "Pct_Debtor": 13.5,
+      "Pct_Beasiswa": 13.5,
+      "Mean_PassRate_S1": 0.901,
+      "Mean_PassRate_S2": 0.892,
+      "Mean_Grade_S1": 12.69,
+      "Mean_Grade_S2": 12.77,
+      "Mean_Failed_S2": 1.3,
+      "Mean_Silhouette_Klaster": 0.182
+    },
+    {
+      "Klaster": "C4",
+      "Jumlah_n": 2007,
+      "Proporsi_Pct": 64.83,
+      "Dropout_Rate_Pct": 11.01,
+      "Graduate_Pct": 68.31,
+      "Enrolled_Pct": 20.68,
+      "Mean_Age": 21.65,
+      "Pct_SPP_Lancar": 98.1,
+      "Pct_Debtor": 4.1,
+      "Pct_Beasiswa": 33.6,
+      "Mean_PassRate_S1": 0.889,
+      "Mean_PassRate_S2": 0.878,
+      "Mean_Grade_S1": 12.88,
+      "Mean_Grade_S2": 12.9,
+      "Mean_Failed_S2": 0.74,
+      "Mean_Silhouette_Klaster": 0.4308
+    }
+  ],
+  "ward_cluster_dropout_summary": [
+    {
+      "Klaster_Ward": "W1",
+      "n": 651,
+      "Dropout_Rate_Pct": 82.33
+    },
+    {
+      "Klaster_Ward": "W2",
+      "n": 191,
+      "Dropout_Rate_Pct": 24.61
+    },
+    {
+      "Klaster_Ward": "W3",
+      "n": 1646,
+      "Dropout_Rate_Pct": 22.72
+    },
+    {
+      "Klaster_Ward": "W4",
+      "n": 608,
+      "Dropout_Rate_Pct": 6.09
+    }
+  ],
+  "pca_129_summary": {
+    "pc1_evr_pct": 24.26,
+    "pc2_evr_pct": 12.9,
+    "pc1_plus_pc2_pct": 37.16,
+    "n_components_50pct": 5,
+    "n_components_80pct": 15,
+    "n_components_90pct": 29,
+    "n_components_95pct": 46,
+    "top_pc1_loadings": [
+      [
+        "Curricular units 1st sem (approved)",
+        0.3241
+      ],
+      [
+        "Curricular units 2nd sem (approved)",
+        0.3226
+      ],
+      [
+        "pass_rate_sem1",
+        0.3082
+      ],
+      [
+        "pass_rate_sem2",
+        0.3027
+      ],
+      [
+        "Curricular units 2nd sem (grade)",
+        0.2947
+      ],
+      [
+        "eval_rate_sem1",
+        0.2899
+      ],
+      [
+        "Curricular units 1st sem (grade)",
+        0.2849
+      ],
+      [
+        "Curricular units 2nd sem (enrolled)",
+        0.2292
+      ]
+    ],
+    "top_pc2_loadings": [
+      [
+        "Curricular units 1st sem (credited)",
+        0.3206
+      ],
+      [
+        "Curricular units 2nd sem (credited)",
+        0.3189
+      ],
+      [
+        "Curricular units 1st sem (enrolled)",
+        0.3022
+      ],
+      [
+        "Curricular units 1st sem (evaluations)",
+        0.2964
+      ],
+      [
+        "failed_units_sem2",
+        0.2775
+      ],
+      [
+        "failed_units_sem1",
+        0.2686
+      ],
+      [
+        "Curricular units 2nd sem (enrolled)",
+        0.2629
+      ],
+      [
+        "Age at enrollment",
+        0.2546
+      ]
+    ]
+  },
+  "integration_comparison": [
+    {
+      "Algoritma": "XGBoost",
+      "Rezim": "R0. Full Fitur (Baseline Tahap 7)",
+      "Dimensi_Masuk": 129,
+      "CV5_F1_Mean": 0.8039,
+      "CV5_F1_Std": 0.0176,
+      "CV5_ROCAUC_Mean": 0.9293,
+      "CV5_ROCAUC_Std": 0.0066,
+      "CV5_PRAUC_Mean": 0.8909,
+      "Val_F1": 0.7657,
+      "Val_ROCAUC": 0.9007,
+      "Val_PRAUC": 0.853,
+      "Test_F1": 0.8249,
+      "Test_ROCAUC": 0.9381,
+      "Waktu_CV_Fit_Detik": 5.52
+    },
+    {
+      "Algoritma": "XGBoost",
+      "Rezim": "R1. Full + Klaster K-Means (K=4)",
+      "Dimensi_Masuk": 137,
+      "CV5_F1_Mean": 0.7989,
+      "CV5_F1_Std": 0.0219,
+      "CV5_ROCAUC_Mean": 0.9274,
+      "CV5_ROCAUC_Std": 0.0087,
+      "CV5_PRAUC_Mean": 0.889,
+      "Val_F1": 0.7634,
+      "Val_ROCAUC": 0.9,
+      "Val_PRAUC": 0.8497,
+      "Test_F1": 0.8365,
+      "Test_ROCAUC": 0.9387,
+      "Waktu_CV_Fit_Detik": 6.31
+    },
+    {
+      "Algoritma": "XGBoost",
+      "Rezim": "R2. Reduksi Dimensi PCA (90% Var)",
+      "Dimensi_Masuk": 29,
+      "CV5_F1_Mean": 0.7701,
+      "CV5_F1_Std": 0.023,
+      "CV5_ROCAUC_Mean": 0.9119,
+      "CV5_ROCAUC_Std": 0.0079,
+      "CV5_PRAUC_Mean": 0.8658,
+      "Val_F1": 0.7443,
+      "Val_ROCAUC": 0.8783,
+      "Val_PRAUC": 0.8127,
+      "Test_F1": 0.8258,
+      "Test_ROCAUC": 0.9295,
+      "Waktu_CV_Fit_Detik": 6.99
+    },
+    {
+      "Algoritma": "XGBoost",
+      "Rezim": "R3. Reduksi Dimensi PCA (95% Var)",
+      "Dimensi_Masuk": 46,
+      "CV5_F1_Mean": 0.7716,
+      "CV5_F1_Std": 0.0254,
+      "CV5_ROCAUC_Mean": 0.9141,
+      "CV5_ROCAUC_Std": 0.0096,
+      "CV5_PRAUC_Mean": 0.8717,
+      "Val_F1": 0.7468,
+      "Val_ROCAUC": 0.8849,
+      "Val_PRAUC": 0.8207,
+      "Test_F1": 0.8099,
+      "Test_ROCAUC": 0.9261,
+      "Waktu_CV_Fit_Detik": 6.86
+    },
+    {
+      "Algoritma": "XGBoost",
+      "Rezim": "R4. Seleksi Fitur Embedded L1",
+      "Dimensi_Masuk": 41,
+      "CV5_F1_Mean": 0.801,
+      "CV5_F1_Std": 0.0178,
+      "CV5_ROCAUC_Mean": 0.9272,
+      "CV5_ROCAUC_Std": 0.0067,
+      "CV5_PRAUC_Mean": 0.8868,
+      "Val_F1": 0.7614,
+      "Val_ROCAUC": 0.9005,
+      "Val_PRAUC": 0.8533,
+      "Test_F1": 0.8244,
+      "Test_ROCAUC": 0.9388,
+      "Waktu_CV_Fit_Detik": 14.33
+    },
+    {
+      "Algoritma": "XGBoost",
+      "Rezim": "R5. Hibrida: Seleksi L1 + Klaster K-Means",
+      "Dimensi_Masuk": 49,
+      "CV5_F1_Mean": 0.7985,
+      "CV5_F1_Std": 0.024,
+      "CV5_ROCAUC_Mean": 0.9263,
+      "CV5_ROCAUC_Std": 0.007,
+      "CV5_PRAUC_Mean": 0.8887,
+      "Val_F1": 0.76,
+      "Val_ROCAUC": 0.9029,
+      "Val_PRAUC": 0.85,
+      "Test_F1": 0.8256,
+      "Test_ROCAUC": 0.9355,
+      "Waktu_CV_Fit_Detik": 15.0
+    },
+    {
+      "Algoritma": "Logistic Regression",
+      "Rezim": "R0. Full Fitur (Baseline Tahap 7)",
+      "Dimensi_Masuk": 129,
+      "CV5_F1_Mean": 0.7935,
+      "CV5_F1_Std": 0.0204,
+      "CV5_ROCAUC_Mean": 0.9193,
+      "CV5_ROCAUC_Std": 0.0061,
+      "CV5_PRAUC_Mean": 0.8813,
+      "Val_F1": 0.7443,
+      "Val_ROCAUC": 0.8947,
+      "Val_PRAUC": 0.8517,
+      "Test_F1": 0.8206,
+      "Test_ROCAUC": 0.9415,
+      "Waktu_CV_Fit_Detik": 1.63
+    },
+    {
+      "Algoritma": "Logistic Regression",
+      "Rezim": "R1. Full + Klaster K-Means (K=4)",
+      "Dimensi_Masuk": 137,
+      "CV5_F1_Mean": 0.792,
+      "CV5_F1_Std": 0.0211,
+      "CV5_ROCAUC_Mean": 0.9188,
+      "CV5_ROCAUC_Std": 0.0073,
+      "CV5_PRAUC_Mean": 0.881,
+      "Val_F1": 0.7462,
+      "Val_ROCAUC": 0.8943,
+      "Val_PRAUC": 0.8521,
+      "Test_F1": 0.8177,
+      "Test_ROCAUC": 0.9412,
+      "Waktu_CV_Fit_Detik": 2.39
+    },
+    {
+      "Algoritma": "Logistic Regression",
+      "Rezim": "R2. Reduksi Dimensi PCA (90% Var)",
+      "Dimensi_Masuk": 29,
+      "CV5_F1_Mean": 0.7762,
+      "CV5_F1_Std": 0.0256,
+      "CV5_ROCAUC_Mean": 0.9149,
+      "CV5_ROCAUC_Std": 0.0074,
+      "CV5_PRAUC_Mean": 0.8711,
+      "Val_F1": 0.7366,
+      "Val_ROCAUC": 0.876,
+      "Val_PRAUC": 0.8056,
+      "Test_F1": 0.8184,
+      "Test_ROCAUC": 0.9344,
+      "Waktu_CV_Fit_Detik": 1.4
+    },
+    {
+      "Algoritma": "Logistic Regression",
+      "Rezim": "R3. Reduksi Dimensi PCA (95% Var)",
+      "Dimensi_Masuk": 46,
+      "CV5_F1_Mean": 0.7826,
+      "CV5_F1_Std": 0.0311,
+      "CV5_ROCAUC_Mean": 0.9181,
+      "CV5_ROCAUC_Std": 0.0054,
+      "CV5_PRAUC_Mean": 0.8749,
+      "Val_F1": 0.7411,
+      "Val_ROCAUC": 0.8852,
+      "Val_PRAUC": 0.8269,
+      "Test_F1": 0.8078,
+      "Test_ROCAUC": 0.9336,
+      "Waktu_CV_Fit_Detik": 1.4
+    },
+    {
+      "Algoritma": "Logistic Regression",
+      "Rezim": "R4. Seleksi Fitur Embedded L1",
+      "Dimensi_Masuk": 41,
+      "CV5_F1_Mean": 0.7935,
+      "CV5_F1_Std": 0.0155,
+      "CV5_ROCAUC_Mean": 0.9212,
+      "CV5_ROCAUC_Std": 0.006,
+      "CV5_PRAUC_Mean": 0.8818,
+      "Val_F1": 0.7576,
+      "Val_ROCAUC": 0.8931,
+      "Val_PRAUC": 0.8443,
+      "Test_F1": 0.8235,
+      "Test_ROCAUC": 0.9391,
+      "Waktu_CV_Fit_Detik": 10.67
+    },
+    {
+      "Algoritma": "Logistic Regression",
+      "Rezim": "R5. Hibrida: Seleksi L1 + Klaster K-Means",
+      "Dimensi_Masuk": 49,
+      "CV5_F1_Mean": 0.792,
+      "CV5_F1_Std": 0.0158,
+      "CV5_ROCAUC_Mean": 0.9207,
+      "CV5_ROCAUC_Std": 0.006,
+      "CV5_PRAUC_Mean": 0.8811,
+      "Val_F1": 0.7487,
+      "Val_ROCAUC": 0.8935,
+      "Val_PRAUC": 0.844,
+      "Test_F1": 0.8206,
+      "Test_ROCAUC": 0.9395,
+      "Waktu_CV_Fit_Detik": 13.22
+    },
+    {
+      "Algoritma": "k-Nearest Neighbors",
+      "Rezim": "R0. Full Fitur (Baseline Tahap 7)",
+      "Dimensi_Masuk": 129,
+      "CV5_F1_Mean": 0.7231,
+      "CV5_F1_Std": 0.0315,
+      "CV5_ROCAUC_Mean": 0.9032,
+      "CV5_ROCAUC_Std": 0.012,
+      "CV5_PRAUC_Mean": 0.8514,
+      "Val_F1": 0.6887,
+      "Val_ROCAUC": 0.8667,
+      "Val_PRAUC": 0.7931,
+      "Test_F1": 0.802,
+      "Test_ROCAUC": 0.9174,
+      "Waktu_CV_Fit_Detik": 1.51
+    },
+    {
+      "Algoritma": "k-Nearest Neighbors",
+      "Rezim": "R1. Full + Klaster K-Means (K=4)",
+      "Dimensi_Masuk": 137,
+      "CV5_F1_Mean": 0.7277,
+      "CV5_F1_Std": 0.0276,
+      "CV5_ROCAUC_Mean": 0.9016,
+      "CV5_ROCAUC_Std": 0.0121,
+      "CV5_PRAUC_Mean": 0.8497,
+      "Val_F1": 0.7043,
+      "Val_ROCAUC": 0.8689,
+      "Val_PRAUC": 0.7951,
+      "Test_F1": 0.805,
+      "Test_ROCAUC": 0.9181,
+      "Waktu_CV_Fit_Detik": 2.34
+    },
+    {
+      "Algoritma": "k-Nearest Neighbors",
+      "Rezim": "R2. Reduksi Dimensi PCA (90% Var)",
+      "Dimensi_Masuk": 29,
+      "CV5_F1_Mean": 0.728,
+      "CV5_F1_Std": 0.0335,
+      "CV5_ROCAUC_Mean": 0.8971,
+      "CV5_ROCAUC_Std": 0.0153,
+      "CV5_PRAUC_Mean": 0.8477,
+      "Val_F1": 0.6848,
+      "Val_ROCAUC": 0.864,
+      "Val_PRAUC": 0.7862,
+      "Test_F1": 0.7837,
+      "Test_ROCAUC": 0.9165,
+      "Waktu_CV_Fit_Detik": 1.5
+    },
+    {
+      "Algoritma": "k-Nearest Neighbors",
+      "Rezim": "R3. Reduksi Dimensi PCA (95% Var)",
+      "Dimensi_Masuk": 46,
+      "CV5_F1_Mean": 0.728,
+      "CV5_F1_Std": 0.0308,
+      "CV5_ROCAUC_Mean": 0.9024,
+      "CV5_ROCAUC_Std": 0.0089,
+      "CV5_PRAUC_Mean": 0.851,
+      "Val_F1": 0.6975,
+      "Val_ROCAUC": 0.8668,
+      "Val_PRAUC": 0.7931,
+      "Test_F1": 0.8,
+      "Test_ROCAUC": 0.9149,
+      "Waktu_CV_Fit_Detik": 1.5
+    },
+    {
+      "Algoritma": "k-Nearest Neighbors",
+      "Rezim": "R4. Seleksi Fitur Embedded L1",
+      "Dimensi_Masuk": 41,
+      "CV5_F1_Mean": 0.7544,
+      "CV5_F1_Std": 0.0214,
+      "CV5_ROCAUC_Mean": 0.9035,
+      "CV5_ROCAUC_Std": 0.0151,
+      "CV5_PRAUC_Mean": 0.8583,
+      "Val_F1": 0.7249,
+      "Val_ROCAUC": 0.872,
+      "Val_PRAUC": 0.7923,
+      "Test_F1": 0.7833,
+      "Test_ROCAUC": 0.9197,
+      "Waktu_CV_Fit_Detik": 11.26
+    },
+    {
+      "Algoritma": "k-Nearest Neighbors",
+      "Rezim": "R5. Hibrida: Seleksi L1 + Klaster K-Means",
+      "Dimensi_Masuk": 49,
+      "CV5_F1_Mean": 0.7532,
+      "CV5_F1_Std": 0.0235,
+      "CV5_ROCAUC_Mean": 0.901,
+      "CV5_ROCAUC_Std": 0.0167,
+      "CV5_PRAUC_Mean": 0.8552,
+      "Val_F1": 0.723,
+      "Val_ROCAUC": 0.8704,
+      "Val_PRAUC": 0.7921,
+      "Test_F1": 0.7752,
+      "Test_ROCAUC": 0.9201,
+      "Waktu_CV_Fit_Detik": 11.26
+    }
+  ],
+  "artifacts": {
+    "kmeans_eval_csv": "D:\\S2\\Machine Learning\\TAS_Sem1_2627\\Proyek_TAS_DropoutML\\outputs\\stage08_kmeans_evaluation.csv",
+    "personas_csv": "D:\\S2\\Machine Learning\\TAS_Sem1_2627\\Proyek_TAS_DropoutML\\outputs\\stage08_cluster_personas.csv",
+    "integration_csv": "D:\\S2\\Machine Learning\\TAS_Sem1_2627\\Proyek_TAS_DropoutML\\outputs\\stage08_integration_comparison.csv",
+    "figures": [
+      "D:\\S2\\Machine Learning\\TAS_Sem1_2627\\Proyek_TAS_DropoutML\\outputs\\figures\\fig08_1_kmeans_elbow_silhouette.png",
+      "D:\\S2\\Machine Learning\\TAS_Sem1_2627\\Proyek_TAS_DropoutML\\outputs\\figures\\fig08_2_hierarchical_dendrogram.png",
+      "D:\\S2\\Machine Learning\\TAS_Sem1_2627\\Proyek_TAS_DropoutML\\outputs\\figures\\fig08_3_profil_klaster_dan_pca.png",
+      "D:\\S2\\Machine Learning\\TAS_Sem1_2627\\Proyek_TAS_DropoutML\\outputs\\figures\\fig08_4_pca_varians_dan_integrasi_model.png"
+    ]
+  }
+}

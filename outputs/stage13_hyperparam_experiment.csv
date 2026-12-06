@@ -1,0 +1,8 @@
+﻿Konfigurasi,learning_rate,max_depth,Train_F1,Val_F1,Val_ROCAUC,Gap_Train_Val_F1
+Depth-Sweep: max_depth=1 (Underfit/Stump),0.05,1,0.8063,0.7442,0.89,0.0622
+Depth-Sweep: max_depth=2 (Dangkal),0.05,2,0.8343,0.7595,0.8959,0.0748
+"Optimal Produksi: max_depth=4, lr=0,05",0.05,4,0.9089,0.7631,0.9,0.1458
+Depth-Sweep: max_depth=7 (Kompleks/Overfit),0.05,7,0.9975,0.7543,0.8931,0.2431
+"LR-Sweep: lr=0,01 (Terlalu Lambat)",0.01,4,0.8296,0.7636,0.887,0.0659
+"LR-Sweep: lr=0,15 (Agresif)",0.15,4,0.9914,0.7525,0.8878,0.2389
+"LR-Sweep: lr=0,35 (Sangat Agresif/Overfit)",0.35,4,1.0,0.7707,0.8908,0.2293

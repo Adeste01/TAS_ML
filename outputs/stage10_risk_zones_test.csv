@@ -1,0 +1,4 @@
+﻿Zona_Risiko,Jumlah_n,Proporsi_Test_Pct,Dropout_Aktual_Pct,Enrolled_Aktual_Pct,Graduate_Aktual_Pct,Rata_Probabilitas_Model
+"Zona Hijau: Risiko Rendah (< 0,24)",411,61.9,6.08,18.25,75.67,0.0642
+"Zona Kuning: Pantauan Menengah (0,24–0,49)",53,7.98,32.08,45.28,22.64,0.3725
+"Zona Merah: Intervensi Prioritas (≥ 0,50)",200,30.12,86.0,10.0,4.0,0.8711

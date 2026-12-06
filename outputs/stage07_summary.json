@@ -1,0 +1,464 @@
+{
+  "n_models": 9,
+  "split_sizes": {
+    "train": 3096,
+    "val": 664,
+    "test": 664
+  },
+  "cv_strategy": "Stratified 5-Fold CV di dalam X_train (pipeline di-fit ulang per fold)",
+  "ranking_by_cv5_roc_auc": [
+    {
+      "Model": "XGBoost",
+      "CV5_ROCAUC_Mean": 0.9293,
+      "CV5_F1_Mean": 0.8039,
+      "Val_ROCAUC": 0.9007,
+      "Val_PRAUC": 0.853,
+      "Val_F1": 0.7657,
+      "Test_ROCAUC": 0.9381,
+      "Test_F1": 0.8249,
+      "Waktu_Latih_Detik": 0.8144
+    },
+    {
+      "Model": "Gradient Boosting",
+      "CV5_ROCAUC_Mean": 0.9265,
+      "CV5_F1_Mean": 0.7921,
+      "Val_ROCAUC": 0.8949,
+      "Val_PRAUC": 0.8459,
+      "Val_F1": 0.7602,
+      "Test_ROCAUC": 0.9378,
+      "Test_F1": 0.8184,
+      "Waktu_Latih_Detik": 2.5852
+    },
+    {
+      "Model": "Random Forest",
+      "CV5_ROCAUC_Mean": 0.924,
+      "CV5_F1_Mean": 0.7888,
+      "Val_ROCAUC": 0.8889,
+      "Val_PRAUC": 0.8267,
+      "Val_F1": 0.7366,
+      "Test_ROCAUC": 0.9375,
+      "Test_F1": 0.8293,
+      "Waktu_Latih_Detik": 1.0973
+    },
+    {
+      "Model": "Support Vector Machine (RBF)",
+      "CV5_ROCAUC_Mean": 0.9201,
+      "CV5_F1_Mean": 0.7841,
+      "Val_ROCAUC": 0.8909,
+      "Val_PRAUC": 0.8382,
+      "Val_F1": 0.7665,
+      "Test_ROCAUC": 0.933,
+      "Test_F1": 0.8177,
+      "Waktu_Latih_Detik": 2.6688
+    },
+    {
+      "Model": "Logistic Regression",
+      "CV5_ROCAUC_Mean": 0.9193,
+      "CV5_F1_Mean": 0.7935,
+      "Val_ROCAUC": 0.8947,
+      "Val_PRAUC": 0.8517,
+      "Val_F1": 0.7443,
+      "Test_ROCAUC": 0.9415,
+      "Test_F1": 0.8206,
+      "Waktu_Latih_Detik": 0.2727
+    },
+    {
+      "Model": "k-Nearest Neighbors",
+      "CV5_ROCAUC_Mean": 0.9032,
+      "CV5_F1_Mean": 0.7231,
+      "Val_ROCAUC": 0.8667,
+      "Val_PRAUC": 0.7931,
+      "Val_F1": 0.6887,
+      "Test_ROCAUC": 0.9174,
+      "Test_F1": 0.802,
+      "Waktu_Latih_Detik": 0.1412
+    },
+    {
+      "Model": "Gaussian Naive Bayes",
+      "CV5_ROCAUC_Mean": 0.8621,
+      "CV5_F1_Mean": 0.7191,
+      "Val_ROCAUC": 0.8433,
+      "Val_PRAUC": 0.7122,
+      "Val_F1": 0.6972,
+      "Test_ROCAUC": 0.8968,
+      "Test_F1": 0.7371,
+      "Waktu_Latih_Detik": 0.1351
+    },
+    {
+      "Model": "Decision Tree",
+      "CV5_ROCAUC_Mean": 0.785,
+      "CV5_F1_Mean": 0.7075,
+      "Val_ROCAUC": 0.7288,
+      "Val_PRAUC": 0.5223,
+      "Val_F1": 0.6313,
+      "Test_ROCAUC": 0.8023,
+      "Test_F1": 0.7324,
+      "Waktu_Latih_Detik": 0.2001
+    },
+    {
+      "Model": "Baseline (Dummy Majority)",
+      "CV5_ROCAUC_Mean": 0.5,
+      "CV5_F1_Mean": 0.0,
+      "Val_ROCAUC": 0.5,
+      "Val_PRAUC": 0.3208,
+      "Val_F1": 0.0,
+      "Test_ROCAUC": 0.5,
+      "Test_F1": 0.0,
+      "Waktu_Latih_Detik": 0.1343
+    }
+  ],
+  "full_results": [
+    {
+      "Model": "Baseline (Dummy Majority)",
+      "Parameter_Utama": "strategy='most_frequent'",
+      "CV5_F1_Mean": 0.0,
+      "CV5_F1_Std": 0.0,
+      "CV5_ROCAUC_Mean": 0.5,
+      "CV5_ROCAUC_Std": 0.0,
+      "CV5_PRAUC_Mean": 0.3211,
+      "CV5_Recall_Mean": 0.0,
+      "Train_Acc": 0.6789,
+      "Train_F1": 0.0,
+      "Train_ROCAUC": 0.5,
+      "Val_Acc": 0.6792,
+      "Val_Precision": 0.0,
+      "Val_Recall": 0.0,
+      "Val_F1": 0.0,
+      "Val_ROCAUC": 0.5,
+      "Val_PRAUC": 0.3208,
+      "Test_Acc": 0.6777,
+      "Test_Precision": 0.0,
+      "Test_Recall": 0.0,
+      "Test_F1": 0.0,
+      "Test_ROCAUC": 0.5,
+      "Test_PRAUC": 0.3223,
+      "Gap_Train_Val_F1": 0.0,
+      "Waktu_Latih_Detik": 0.1343,
+      "Waktu_Prediksi_Val_ms": 47.2
+    },
+    {
+      "Model": "Logistic Regression",
+      "Parameter_Utama": "C=1.0, L2, solver='lbfgs', max_iter=2000",
+      "CV5_F1_Mean": 0.7935,
+      "CV5_F1_Std": 0.0204,
+      "CV5_ROCAUC_Mean": 0.9193,
+      "CV5_ROCAUC_Std": 0.0061,
+      "CV5_PRAUC_Mean": 0.8813,
+      "CV5_Recall_Mean": 0.7434,
+      "Train_Acc": 0.8928,
+      "Train_F1": 0.8207,
+      "Train_ROCAUC": 0.9393,
+      "Val_Acc": 0.8479,
+      "Val_Precision": 0.8077,
+      "Val_Recall": 0.6901,
+      "Val_F1": 0.7443,
+      "Val_ROCAUC": 0.8947,
+      "Val_PRAUC": 0.8517,
+      "Test_Acc": 0.8901,
+      "Test_Precision": 0.8653,
+      "Test_Recall": 0.7804,
+      "Test_F1": 0.8206,
+      "Test_ROCAUC": 0.9415,
+      "Test_PRAUC": 0.9128,
+      "Gap_Train_Val_F1": 0.0764,
+      "Waktu_Latih_Detik": 0.2727,
+      "Waktu_Prediksi_Val_ms": 47.96
+    },
+    {
+      "Model": "Decision Tree",
+      "Parameter_Utama": "criterion='gini', max_depth=None (default)",
+      "CV5_F1_Mean": 0.7075,
+      "CV5_F1_Std": 0.0243,
+      "CV5_ROCAUC_Mean": 0.785,
+      "CV5_ROCAUC_Std": 0.0187,
+      "CV5_PRAUC_Mean": 0.5941,
+      "CV5_Recall_Mean": 0.7112,
+      "Train_Acc": 1.0,
+      "Train_F1": 1.0,
+      "Train_ROCAUC": 1.0,
+      "Val_Acc": 0.7696,
+      "Val_Precision": 0.6485,
+      "Val_Recall": 0.615,
+      "Val_F1": 0.6313,
+      "Val_ROCAUC": 0.7288,
+      "Val_PRAUC": 0.5223,
+      "Test_Acc": 0.8283,
+      "Test_Precision": 0.7358,
+      "Test_Recall": 0.729,
+      "Test_F1": 0.7324,
+      "Test_ROCAUC": 0.8023,
+      "Test_PRAUC": 0.6238,
+      "Gap_Train_Val_F1": 0.3687,
+      "Waktu_Latih_Detik": 0.2001,
+      "Waktu_Prediksi_Val_ms": 46.4
+    },
+    {
+      "Model": "Random Forest",
+      "Parameter_Utama": "n_estimators=200, max_features='sqrt'",
+      "CV5_F1_Mean": 0.7888,
+      "CV5_F1_Std": 0.0199,
+      "CV5_ROCAUC_Mean": 0.924,
+      "CV5_ROCAUC_Std": 0.0072,
+      "CV5_PRAUC_Mean": 0.8792,
+      "CV5_Recall_Mean": 0.7293,
+      "Train_Acc": 1.0,
+      "Train_F1": 1.0,
+      "Train_ROCAUC": 1.0,
+      "Val_Acc": 0.8449,
+      "Val_Precision": 0.809,
+      "Val_Recall": 0.6761,
+      "Val_F1": 0.7366,
+      "Val_ROCAUC": 0.8889,
+      "Val_PRAUC": 0.8267,
+      "Test_Acc": 0.8946,
+      "Test_Precision": 0.8673,
+      "Test_Recall": 0.7944,
+      "Test_F1": 0.8293,
+      "Test_ROCAUC": 0.9375,
+      "Test_PRAUC": 0.912,
+      "Gap_Train_Val_F1": 0.2634,
+      "Waktu_Latih_Detik": 1.0973,
+      "Waktu_Prediksi_Val_ms": 133.46
+    },
+    {
+      "Model": "Support Vector Machine (RBF)",
+      "Parameter_Utama": "kernel='rbf', C=1.0, gamma='scale'",
+      "CV5_F1_Mean": 0.7841,
+      "CV5_F1_Std": 0.0196,
+      "CV5_ROCAUC_Mean": 0.9201,
+      "CV5_ROCAUC_Std": 0.0106,
+      "CV5_PRAUC_Mean": 0.8771,
+      "CV5_Recall_Mean": 0.7082,
+      "Train_Acc": 0.9147,
+      "Train_F1": 0.8579,
+      "Train_ROCAUC": 0.9643,
+      "Val_Acc": 0.8614,
+      "Val_Precision": 0.8343,
+      "Val_Recall": 0.7089,
+      "Val_F1": 0.7665,
+      "Val_ROCAUC": 0.8909,
+      "Val_PRAUC": 0.8382,
+      "Test_Acc": 0.8886,
+      "Test_Precision": 0.8646,
+      "Test_Recall": 0.7757,
+      "Test_F1": 0.8177,
+      "Test_ROCAUC": 0.933,
+      "Test_PRAUC": 0.905,
+      "Gap_Train_Val_F1": 0.0914,
+      "Waktu_Latih_Detik": 2.6688,
+      "Waktu_Prediksi_Val_ms": 185.97
+    },
+    {
+      "Model": "k-Nearest Neighbors",
+      "Parameter_Utama": "n_neighbors=11, weights='distance', p=2",
+      "CV5_F1_Mean": 0.7231,
+      "CV5_F1_Std": 0.0315,
+      "CV5_ROCAUC_Mean": 0.9032,
+      "CV5_ROCAUC_Std": 0.012,
+      "CV5_PRAUC_Mean": 0.8514,
+      "CV5_Recall_Mean": 0.6227,
+      "Train_Acc": 1.0,
+      "Train_F1": 1.0,
+      "Train_ROCAUC": 1.0,
+      "Val_Acc": 0.8298,
+      "Val_Precision": 0.8333,
+      "Val_Recall": 0.5869,
+      "Val_F1": 0.6887,
+      "Val_ROCAUC": 0.8667,
+      "Val_PRAUC": 0.7931,
+      "Test_Acc": 0.8825,
+      "Test_Precision": 0.8778,
+      "Test_Recall": 0.7383,
+      "Test_F1": 0.802,
+      "Test_ROCAUC": 0.9174,
+      "Test_PRAUC": 0.8898,
+      "Gap_Train_Val_F1": 0.3113,
+      "Waktu_Latih_Detik": 0.1412,
+      "Waktu_Prediksi_Val_ms": 83.82
+    },
+    {
+      "Model": "Gaussian Naive Bayes",
+      "Parameter_Utama": "var_smoothing=1e-9 (default)",
+      "CV5_F1_Mean": 0.7191,
+      "CV5_F1_Std": 0.0147,
+      "CV5_ROCAUC_Mean": 0.8621,
+      "CV5_ROCAUC_Std": 0.0125,
+      "CV5_PRAUC_Mean": 0.7259,
+      "CV5_Recall_Mean": 0.7595,
+      "Train_Acc": 0.8178,
+      "Train_F1": 0.7304,
+      "Train_ROCAUC": 0.8794,
+      "Val_Acc": 0.8012,
+      "Val_Precision": 0.6816,
+      "Val_Recall": 0.7136,
+      "Val_F1": 0.6972,
+      "Val_ROCAUC": 0.8433,
+      "Val_PRAUC": 0.7122,
+      "Test_Acc": 0.8238,
+      "Test_Precision": 0.71,
+      "Test_Recall": 0.7664,
+      "Test_F1": 0.7371,
+      "Test_ROCAUC": 0.8968,
+      "Test_PRAUC": 0.7747,
+      "Gap_Train_Val_F1": 0.0332,
+      "Waktu_Latih_Detik": 0.1351,
+      "Waktu_Prediksi_Val_ms": 49.69
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Parameter_Utama": "n_estimators=150, lr=0.05, max_depth=3",
+      "CV5_F1_Mean": 0.7921,
+      "CV5_F1_Std": 0.0158,
+      "CV5_ROCAUC_Mean": 0.9265,
+      "CV5_ROCAUC_Std": 0.0046,
+      "CV5_PRAUC_Mean": 0.8875,
+      "CV5_Recall_Mean": 0.7374,
+      "Train_Acc": 0.9076,
+      "Train_F1": 0.8446,
+      "Train_ROCAUC": 0.9583,
+      "Val_Acc": 0.8584,
+      "Val_Precision": 0.8324,
+      "Val_Recall": 0.6995,
+      "Val_F1": 0.7602,
+      "Val_ROCAUC": 0.8949,
+      "Val_PRAUC": 0.8459,
+      "Test_Acc": 0.887,
+      "Test_Precision": 0.8492,
+      "Test_Recall": 0.7897,
+      "Test_F1": 0.8184,
+      "Test_ROCAUC": 0.9378,
+      "Test_PRAUC": 0.9103,
+      "Gap_Train_Val_F1": 0.0844,
+      "Waktu_Latih_Detik": 2.5852,
+      "Waktu_Prediksi_Val_ms": 49.25
+    },
+    {
+      "Model": "XGBoost",
+      "Parameter_Utama": "n_estimators=200, lr=0.05, max_depth=4, sub=0.8",
+      "CV5_F1_Mean": 0.8039,
+      "CV5_F1_Std": 0.0176,
+      "CV5_ROCAUC_Mean": 0.9293,
+      "CV5_ROCAUC_Std": 0.0066,
+      "CV5_PRAUC_Mean": 0.8909,
+      "CV5_Recall_Mean": 0.7515,
+      "Train_Acc": 0.9309,
+      "Train_F1": 0.8854,
+      "Train_ROCAUC": 0.9805,
+      "Val_Acc": 0.8599,
+      "Val_Precision": 0.8261,
+      "Val_Recall": 0.7136,
+      "Val_F1": 0.7657,
+      "Val_ROCAUC": 0.9007,
+      "Val_PRAUC": 0.853,
+      "Test_Acc": 0.8901,
+      "Test_Precision": 0.8473,
+      "Test_Recall": 0.8037,
+      "Test_F1": 0.8249,
+      "Test_ROCAUC": 0.9381,
+      "Test_PRAUC": 0.9124,
+      "Gap_Train_Val_F1": 0.1197,
+      "Waktu_Latih_Detik": 0.8144,
+      "Waktu_Prediksi_Val_ms": 54.76
+    }
+  ],
+  "validation_confusion_matrices": {
+    "Baseline (Dummy Majority)": [
+      [
+        451,
+        0
+      ],
+      [
+        213,
+        0
+      ]
+    ],
+    "Logistic Regression": [
+      [
+        416,
+        35
+      ],
+      [
+        66,
+        147
+      ]
+    ],
+    "Decision Tree": [
+      [
+        380,
+        71
+      ],
+      [
+        82,
+        131
+      ]
+    ],
+    "Random Forest": [
+      [
+        417,
+        34
+      ],
+      [
+        69,
+        144
+      ]
+    ],
+    "Support Vector Machine (RBF)": [
+      [
+        421,
+        30
+      ],
+      [
+        62,
+        151
+      ]
+    ],
+    "k-Nearest Neighbors": [
+      [
+        426,
+        25
+      ],
+      [
+        88,
+        125
+      ]
+    ],
+    "Gaussian Naive Bayes": [
+      [
+        380,
+        71
+      ],
+      [
+        61,
+        152
+      ]
+    ],
+    "Gradient Boosting": [
+      [
+        421,
+        30
+      ],
+      [
+        64,
+        149
+      ]
+    ],
+    "XGBoost": [
+      [
+        419,
+        32
+      ],
+      [
+        61,
+        152
+      ]
+    ]
+  },
+  "artifacts": {
+    "results_csv": "D:\\S2\\Machine Learning\\TAS_Sem1_2627\\Proyek_TAS_DropoutML\\outputs\\stage07_supervised_results.csv",
+    "figures": [
+      "D:\\S2\\Machine Learning\\TAS_Sem1_2627\\Proyek_TAS_DropoutML\\outputs\\figures\\fig07_1_komparasi_9_model_supervised.png",
+      "D:\\S2\\Machine Learning\\TAS_Sem1_2627\\Proyek_TAS_DropoutML\\outputs\\figures\\fig07_2_roc_pr_curves_9_model.png",
+      "D:\\S2\\Machine Learning\\TAS_Sem1_2627\\Proyek_TAS_DropoutML\\outputs\\figures\\fig07_3_tradeoff_komputasi_performa.png"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+﻿Skenario_Ablasi,Val_F1,Val_ROCAUC,Val_PRAUC,Delta_Val_ROCAUC,Delta_Val_PRAUC,Test_F1,Test_ROCAUC,Delta_Test_ROCAUC
+Full Tuned Model (Lengkap),0.7631,0.9,0.8507,0.0,0.0,0.8309,0.9371,0.0
+Tanpa 12 Fitur Rekayasa Domain,0.757,0.8966,0.8467,-0.0034,-0.004,0.8218,0.9325,-0.0046
+Tanpa OHE Fitur Nominal (Kode Mentah),0.7583,0.9006,0.8525,0.0006,0.0018,0.8184,0.9374,0.0003
+"Tanpa Fitur Finansial (SPP, Debtor, Beasiswa)",0.7147,0.8789,0.8147,-0.0211,-0.036,0.7901,0.9257,-0.0114
+"Tanpa Fitur Makroekonomi (Unemp, Infl, GDP)",0.7469,0.8974,0.8458,-0.0026,-0.0049,0.8286,0.9383,0.0012
