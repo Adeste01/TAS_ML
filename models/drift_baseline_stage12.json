@@ -1,0 +1,188 @@
+{
+  "created_stage": "Tahap 12 — Basic MLOps",
+  "reference_cohort": "Train Set (n=3096, random_state=42)",
+  "baseline_evaluation_cohort": "Test Set (n=664)",
+  "model_registry_manifest": [
+    {
+      "filename": "best_model_stage09.joblib",
+      "bytes": 523164,
+      "sha256": "4D7D49F2BE0AC0385DA95559319B16555CFD1808B4BD3E79D21617530B949741"
+    },
+    {
+      "filename": "drift_baseline_stage12.json",
+      "bytes": 4770,
+      "sha256": "B8298ABB0DE96E10B4031674C0E5813897F13F75EA6F797BEEDAE36F1FED153B"
+    },
+    {
+      "filename": "kmeans_persona_stage08.joblib",
+      "bytes": 15255,
+      "sha256": "0634840DE504E7D8C27BD3D327616381461F23E5137AF8AE1B142972BF22C90C"
+    },
+    {
+      "filename": "model_metadata.json",
+      "bytes": 1751,
+      "sha256": "0E7C5601CBD60A55AF44A54EAE0F9D4F956721FF0FD309F3FD9B7415AB8ED4EE"
+    },
+    {
+      "filename": "preprocessor_stage05.joblib",
+      "bytes": 31976,
+      "sha256": "15AF03B08692897F46B88487D9DF619F41FFF0886FEA4736738A5600B7914D2B"
+    },
+    {
+      "filename": "tuned_lr_stage09.joblib",
+      "bytes": 33674,
+      "sha256": "4F87744B9A3CE5DF646A0E80A9BB7D550C14DAFDA1CDAB4521BAF2180807E33D"
+    }
+  ],
+  "baseline_test_drift": {
+    "n_reference": 3096,
+    "n_current": 664,
+    "overall_status": "STABIL",
+    "max_psi": 0.02309,
+    "alert_features": [],
+    "warning_features": [],
+    "prediction_drift": {
+      "psi": 0.01886,
+      "ks_stat": 0.03787,
+      "ks_pvalue": 0.40167,
+      "ref_mean_prob": 0.321,
+      "cur_mean_prob": 0.3319,
+      "ref_flagged_t024_pct": 36.63,
+      "cur_flagged_t024_pct": 38.1,
+      "status": "STABIL"
+    },
+    "feature_reports": [
+      {
+        "fitur": "failed_units_sem2",
+        "tipe": "numerik",
+        "psi": 0.00342,
+        "ks_stat": 0.02635,
+        "ks_pvalue": 0.83078,
+        "ref_mean": 1.7904,
+        "cur_mean": 1.869,
+        "status": "STABIL"
+      },
+      {
+        "fitur": "pass_rate_sem2",
+        "tipe": "numerik",
+        "psi": 0.00658,
+        "ks_stat": 0.01179,
+        "ks_pvalue": 1.0,
+        "ref_mean": 0.6571,
+        "cur_mean": 0.6589,
+        "status": "STABIL"
+      },
+      {
+        "fitur": "failed_units_sem1",
+        "tipe": "numerik",
+        "psi": 0.01001,
+        "ks_stat": 0.04427,
+        "ks_pvalue": 0.22652,
+        "ref_mean": 1.5481,
+        "cur_mean": 1.6717,
+        "status": "STABIL"
+      },
+      {
+        "fitur": "pass_rate_sem1",
+        "tipe": "numerik",
+        "psi": 0.008,
+        "ks_stat": 0.03502,
+        "ks_pvalue": 0.50085,
+        "ref_mean": 0.6972,
+        "cur_mean": 0.691,
+        "status": "STABIL"
+      },
+      {
+        "fitur": "financial_risk_score",
+        "tipe": "numerik",
+        "psi": 0.00407,
+        "ks_stat": 0.02364,
+        "ks_pvalue": 0.91155,
+        "ref_mean": 0.9767,
+        "cur_mean": 1.0136,
+        "status": "STABIL"
+      },
+      {
+        "fitur": "Age at enrollment",
+        "tipe": "numerik",
+        "psi": 0.01863,
+        "ks_stat": 0.04159,
+        "ks_pvalue": 0.29139,
+        "ref_mean": 23.2164,
+        "cur_mean": 23.375,
+        "status": "STABIL"
+      },
+      {
+        "fitur": "Curricular units 2nd sem (grade)",
+        "tipe": "numerik",
+        "psi": 0.01362,
+        "ks_stat": 0.03514,
+        "ks_pvalue": 0.49656,
+        "ref_mean": 10.1798,
+        "cur_mean": 10.2543,
+        "status": "STABIL"
+      },
+      {
+        "fitur": "Admission grade",
+        "tipe": "numerik",
+        "psi": 0.02309,
+        "ks_stat": 0.03025,
+        "ks_pvalue": 0.68554,
+        "ref_mean": 126.9157,
+        "cur_mean": 126.9869,
+        "status": "STABIL"
+      },
+      {
+        "fitur": "Tuition fees up to date",
+        "tipe": "biner",
+        "psi": 0.00017,
+        "ks_stat": null,
+        "ks_pvalue": null,
+        "ref_mean": 0.8808,
+        "cur_mean": 0.8765,
+        "status": "STABIL"
+      },
+      {
+        "fitur": "Debtor",
+        "tipe": "biner",
+        "psi": 0.00601,
+        "ks_stat": null,
+        "ks_pvalue": null,
+        "ref_mean": 0.1101,
+        "cur_mean": 0.1355,
+        "status": "STABIL"
+      },
+      {
+        "fitur": "Scholarship holder",
+        "tipe": "biner",
+        "psi": 0.00027,
+        "ks_stat": null,
+        "ks_pvalue": null,
+        "ref_mean": 0.2526,
+        "cur_mean": 0.2455,
+        "status": "STABIL"
+      }
+    ]
+  },
+  "baseline_test_calibration": {
+    "brier_score": 0.08177,
+    "ece": 0.02673,
+    "status": "SEHAT"
+  },
+  "psi_thresholds": {
+    "stable_lt": 0.1,
+    "warning_between": [
+      0.1,
+      0.2
+    ],
+    "alert_ge": 0.2
+  },
+  "calibration_thresholds": {
+    "healthy_ece_le": 0.05,
+    "recalibrate_ece_between": [
+      0.05,
+      0.08
+    ],
+    "retrain_ece_gt": 0.08
+  }
+}
