@@ -1,7 +1,0 @@
-﻿Fase_Waktu,Model,Fitur_Asli,Val_Acc,Val_Recall,Val_F1,Val_ROCAUC,Val_PRAUC,Test_Acc,Test_Recall,Test_F1,Test_ROCAUC,Test_PRAUC
-T0: Pra-Kuliah (Pendaftaran Saja),Gradient Boosting (Tuned),24,0.7831,0.4789,0.5862,0.7925,0.7129,0.7846,0.5187,0.6082,0.8512,0.7645
-T0: Pra-Kuliah (Pendaftaran Saja),Logistic Regression (Tuned),24,0.7801,0.4413,0.5629,0.7995,0.707,0.7967,0.5187,0.6218,0.8535,0.7693
-T1: Pra-Kuliah + Akhir Semester 1,Gradient Boosting (Tuned),30,0.8313,0.6479,0.7113,0.8817,0.832,0.872,0.7664,0.7942,0.9234,0.8831
-T1: Pra-Kuliah + Akhir Semester 1,Logistic Regression (Tuned),30,0.8373,0.6479,0.7188,0.8809,0.8336,0.8855,0.7664,0.8119,0.9347,0.8944
-T2: Lengkap (+ Akhir Semester 2),Gradient Boosting (Tuned),36,0.8509,0.7136,0.7543,0.9009,0.8493,0.887,0.7944,0.8193,0.9361,0.912
-T2: Lengkap (+ Akhir Semester 2),Logistic Regression (Tuned),36,0.8539,0.6995,0.7544,0.8937,0.8458,0.8931,0.771,0.8229,0.9401,0.9119

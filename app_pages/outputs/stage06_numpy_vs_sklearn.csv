@@ -1,4 +1,0 @@
-﻿Implementasi,C,Iterasi,Konvergen,Waktu_Detik,Objektif_Train,Norm_w_L2,Train_Accuracy,Train_Precision,Train_Recall,Train_F1_Score,Train_ROC_AUC,Train_PR_AUC,Train_Log_Loss,Val_Accuracy,Val_Precision,Val_Recall,Val_F1_Score,Val_ROC_AUC,Val_PR_AUC,Val_Log_Loss
-"NumPy Mandiri (GD + Momentum 0,8; lr=0,5)",1.0,8000,False,6.2583,0.279308,4.8645,0.8934,0.8869,0.7656,0.8218,0.9393,0.9071,0.275486,0.8479,0.8077,0.6901,0.7443,0.8947,0.8518,0.366014
-"NumPy Mandiri (Batch GD Murni; lr=0,5)",1.0,8000,False,6.4148,0.279316,4.8012,0.8931,0.8859,0.7656,0.8214,0.9392,0.907,0.275593,0.8479,0.8077,0.6901,0.7443,0.8947,0.8518,0.365862
-Scikit-Learn (L-BFGS Quasi-Newton),1.0,314,True,0.4743,0.279308,4.8644,0.8934,0.8869,0.7656,0.8218,0.9393,0.9071,0.275487,0.8479,0.8077,0.6901,0.7443,0.8947,0.8518,0.366015
